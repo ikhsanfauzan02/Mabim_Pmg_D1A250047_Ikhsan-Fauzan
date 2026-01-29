@@ -1,0 +1,16 @@
+.login-button{
+  margin: 40px 0;
+  width: 100px;
+  color: white;
+  padding: 5px;
+  background: #4f46e5;
+  border-radius: 6px;
+  border: none;
+}
+.login-button:hover{
+  background: #4338ca;
+}
+a{
+    color: white;
+    text-decoration: none;
+}

@@ -1,0 +1,52 @@
+*{
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body{
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(125deg, #46e576, #d48f06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.login-class{
+  background: #ffffff;
+  padding: 30px;
+  width: 320px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.judul-login{
+  /* font-weight: 700; */
+  color: red;
+  text-align: center;
+}
+label{
+  font-size: 14px;
+}
+input{
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.login-button{
+  width: 100%;
+  color: white;
+  padding: 10px;
+  background: #4f46e5;
+  border-radius: 6px;
+  border: none;
+}
+
+.login-button:hover{
+  background: #4338ca;
+}
+.error{
+  font-size: 13px;
+  text-align: center;
+  display: none;
+  color: red;
+}
